@@ -18,11 +18,11 @@ See [matching exceptions](docs/exceptions.md) before using assembly, `volatile` 
 ## Progress
 
 <!-- progress:start -->
-`█████████████████░░░` **86.21%** of the code matched · data 100.00% · 4570/4763 functions
+`█████████████████░░░` **86.21%** of the code matched · data 100.00% · 4572/4763 functions
 
 | Part of the code | Files | Functions | Share of all code |
 |---|---|---|---|
-| Auto-matched (raw m2c output, to clean up) | 4551 | 4550/4551 | 85.04% |
+| Auto-matched (raw m2c output, to clean up) | 4553 | 4552/4553 | 85.05% |
 | Reused from other decompilations, not merged into files yet | 20 | 20/20 | 1.17% |
 | Game code: `src/data/` | 1462 | 0/0 | 0.00% |
 
