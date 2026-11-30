@@ -34,6 +34,10 @@ src/auto/OSi_ReferSymbol.c:
     complete
     .text       start:0x02000b80 end:0x02000b84
 
+src/auto/main.c:
+    complete
+    .text       start:0x02000bc0 end:0x02000e0c
+
 src/auto/func_02000e20.c:
     complete
     .text       start:0x02000e20 end:0x02001070
