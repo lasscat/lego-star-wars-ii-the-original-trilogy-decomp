@@ -14529,6 +14529,10 @@ src/auto/func_02005698.cpp:
     complete
     .text       start:0x02005698 end:0x02005854
 
+src/auto/func_02005854.cpp:
+    complete
+    .text       start:0x02005854 end:0x02005c44
+
 src/auto/func_02005c44.cpp:
     complete
     .text       start:0x02005c44 end:0x020061bc
