@@ -10106,6 +10106,10 @@ src/auto/_ExitProcess.c:
     complete
     .text       start:0x020e4c54 end:0x020e4c60
 
+src/auto/__sinit_020e4d34.c:
+    complete
+    .init       start:0x020e4d34 end:0x020e4d58
+
 src/auto/func_02060184.c:
     complete
     .text       start:0x02060184 end:0x02060198
