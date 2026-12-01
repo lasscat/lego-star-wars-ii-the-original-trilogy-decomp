@@ -10114,6 +10114,10 @@ src/auto/__sinit_020e4c60.c:
     complete
     .init       start:0x020e4c60 end:0x020e4d04
 
+src/auto/__sinit_020e4d04.c:
+    complete
+    .init       start:0x020e4d04 end:0x020e4d34
+
 src/auto/__sinit_020e4d34.c:
     complete
     .init       start:0x020e4d34 end:0x020e4d58
