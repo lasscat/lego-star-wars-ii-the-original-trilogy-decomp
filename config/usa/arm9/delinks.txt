@@ -10154,6 +10154,10 @@ src/auto/__sinit_020e5168.c:
     complete
     .init       start:0x020e5168 end:0x020e535c
 
+src/auto/__sinit_020e5388.c:
+    complete
+    .init       start:0x020e5388 end:0x020e5528
+
 src/auto/func_02060184.c:
     complete
     .text       start:0x02060184 end:0x02060198
