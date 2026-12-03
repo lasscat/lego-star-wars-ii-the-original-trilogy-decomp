@@ -8186,6 +8186,10 @@ src/auto/func_020c1090.c:
     complete
     .text       start:0x020c1090 end:0x020c1598
 
+src/auto/func_020c1598.c:
+    complete
+    .text       start:0x020c1598 end:0x020c204c
+
 src/auto/NNS_FndInitList.c:
     complete
     .text       start:0x020c204c end:0x020c2064
@@ -16242,6 +16246,10 @@ src/auto/func_0209f30c.c:
 src/auto/func_0209f404.c:
     complete
     .text       start:0x0209f404 end:0x0209f494
+
+src/auto/func_020a1b64.c:
+    complete
+    .text       start:0x020a1b64 end:0x020a2064
 
 src/auto/func_020a2064.c:
     complete
